@@ -58,9 +58,15 @@ valueDisplays.forEach((valueDisplay) => {
 // PROGRAM
 function showProgram(id) {
     document.querySelectorAll('.program-section')
-        .forEach(section => section.classList.remove('active'));
+        .forEach(section => {
+            section.classList.remove('active');
+        });
 
-    document.getElementById(id).classList.add('active');
+    const target = document.getElementById(id);
+
+    if (target) {
+        target.classList.add('active');
+    }
 }
 
 window.addEventListener('load', () => {
@@ -68,5 +74,8 @@ window.addEventListener('load', () => {
 
     if (hash) {
         showProgram(hash);
+    } else {
+        showProgram('sosial');
     }
 });
+
