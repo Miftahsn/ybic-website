@@ -1,0 +1,114 @@
+.program-section {
+    opacity: 0;
+    padding: 100px 0;
+    transform: translateY(20px);
+    background-color: var(--background-white);
+
+
+    visibility: hidden;
+    position: absolute;
+
+    transition:
+        opacity .8s ease,
+        transform .8s ease;
+}
+
+.program-section.active {
+    opacity: 1;
+    transform: translateY(0);
+
+    visibility: visible;
+    position: relative;
+
+}
+
+.program-content.active .program-wrapper {
+    animation: fadeUp .6s ease;
+}
+
+.program-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.program-gallery {
+    flex: 1;
+}
+
+.program-content {
+    flex: 1;
+}
+
+.program-tag {
+    color: var(--primary-blue);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.program-content h2 {
+    margin: 15px 0 25px;
+    color: var(--primary-blue);
+    font-size: 2.5rem;
+}
+
+.program-content p {
+    line-height: 1.8;
+    color: #666;
+}
+
+.program-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.program-item {
+    background: #f4f8ff;
+    color: var(--primary-blue);
+
+    padding: 12px 18px;
+
+    border-radius: 30px;
+
+    font-weight: 500;
+
+    border: 1px solid rgba(0, 0, 0, .05);
+}
+
+.program-action {
+    margin-top: 40px;
+}
+
+.btn-donasi {
+    display: inline-block;
+
+    background: var(--primary-blue);
+    color: white;
+
+    padding: 14px 32px;
+
+    border-radius: 50px;
+
+    text-decoration: none;
+    font-weight: 600;
+
+    transition: .3s ease;
+}
+
+.btn-donasi:hover {
+    transform: translateY(-3px);
+    color: white;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .15);
+}
+
+@media (max-width: 768px) {
+
+    .program-wrapper {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+}

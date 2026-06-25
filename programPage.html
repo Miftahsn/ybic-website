@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program</title>
+    <link rel="icon" type="image/x-icon" href="./assets/images/logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/programPage.css">
+
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand" href="index.html">
+                <img src="./assets/images/logo.png" alt="logo ybic" width="40" height="40">
+            </a>
+
+            <!-- Hamburger -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link poppins-semibold" href="index.html#hero">Beranda</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link poppins-semibold" href="tentangKamiPage.html">Tentang Kami</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link poppins-semibold dropdown-toggle" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Program
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" onclick="showProgram('sosial')"
+                                    href="programPage.html#sosial">Bantuan Sosial </a></li>
+
+                            <li><a class="dropdown-item" onclick="showProgram('pendidikan')"
+                                    href="programPage.html#pendidikan">Program Pendidikan </a></li>
+
+                            <li><a class="dropdown-item" onclick="showProgram('pembangunan')"
+                                    href="programPage.html#pembangunan">Program Pembangunan </a></li>
+
+                        </ul>
+                    </li>
+
+
+                    <li class="nav-item">
+                        <a class="nav-link poppins-semibold" href="index.html#kontak">Kontak</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link poppins-semibold" href="index.html#donasi">
+
+                            Donasi
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- BANTUAN SOSIAL -->
+    <section class="program-section active" id="sosial">
+
+        <div class="container">
+
+            <div class="program-wrapper">
+
+                <div class="program-gallery">
+                    <img src="/assets/images/kolase/kolase-bukber.png" alt="Bantuan Sosial">
+                </div>
+
+                <div class="program-content">
+
+                    <span class="program-tag">
+                        Program YBIC
+                    </span>
+
+                    <h2>Program Bantuan Sosial</h2>
+
+                    <p>
+                        Bergerak aktif bersosial dalam berbagai situasi serta peduli terhadap kondisi masyarakat terkini
+                        demi mewujudkan masyarakat yang lebih maju, selamat, dan sejahtera. Melalui berbagai kegiatan
+                        sosial dan kemanusiaan, Yayasan Bangun Insan Cita hadir untuk membantu meringankan beban
+                        masyarakat yang membutuhkan, memperkuat rasa kepedulian, serta menumbuhkan semangat gotong
+                        royong di tengah kehidupan bermasyarakat.
+                        <br><br>
+                        Program ini diwujudkan melalui berbagai kegiatan seperti santunan, bantuan kemanusiaan,
+                        pembagian bingkisan Ramadhan, dan penyaluran hewan kurban. Setiap kegiatan dirancang untuk
+                        memberikan manfaat yang nyata sekaligus menjadi sarana mempererat hubungan sosial serta
+                        memperkuat nilai-nilai kemanusiaan dan kepedulian terhadap sesama.
+                    </p>
+
+                    <div class="program-list">
+
+                        <div class="program-item">
+                            Santunan
+                        </div>
+
+                        <div class="program-item">
+                            Bantuan Kemanusiaan
+                        </div>
+
+                        <div class="program-item">
+                            Bingkisan Parsel Ramadhan
+                        </div>
+
+                        <div class="program-item">
+                            Pembagian Kurban
+                        </div>
+
+                    </div>
+                    <div class="program-action">
+                        <a href="index.html#donasi" class="btn-donasi">
+                            Donasi Sekarang
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROGRAM PENDIDKAN -->
+    <section id="pendidikan" class="program-section">
+        <div class="container">
+
+            <div class="program-wrapper">
+
+                <div class="program-gallery">
+                    <img src="/assets/images/kolase/silat-tpa.png" alt="Program Pendidikan">
+                </div>
+
+                <div class="program-content">
+
+                    <span class="program-tag">
+                        Program YBIC
+                    </span>
+
+                    <h2>Program Pendidikan</h2>
+
+                    <p>
+                        Pendidikan merupakan fondasi utama dalam membangun generasi yang unggul dan berkarakter. Oleh
+                        karena itu, Yayasan Bangun Insan Cita berkomitmen untuk turut berkontribusi dalam memajukan
+                        pendidikan serta membentuk pribadi yang berilmu, berakhlak, dan siap menghadapi tantangan masa
+                        depan.
+                        <br><br>
+                        Melalui berbagai kegiatan pendidikan dan pembinaan, seperti TPA, Program Pembinaan Bahasa dan
+                        Akhlak (PPBA), serta kegiatan silat, kami berupaya memberikan ruang belajar yang positif bagi
+                        anak-anak dan generasi muda. Program ini tidak hanya berfokus pada peningkatan pengetahuan,
+                        tetapi juga pada pembentukan karakter, kedisiplinan, dan nilai-nilai moral yang kuat sebagai
+                        bekal kehidupan di masa mendatang.
+                    </p>
+
+                    <div class="program-list">
+
+                        <div class="program-item">
+                            TPA
+                        </div>
+
+                        <div class="program-item">
+                            PPBA (program Pembinaan bahasa dan Akhlaq)
+                        </div>
+
+                        <div class="program-item">
+                            Silat
+                        </div>
+
+                    </div>
+                    <div class="program-action">
+                        <a href="index.html#donasi" class="btn-donasi">
+                            Donasi Sekarang
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROGRAM PEMBANGUNAN -->
+    <section id="pembangunan" class="program-section">
+        <div class="container">
+
+            <div class="program-wrapper">
+
+                <div class="program-gallery">
+                    <img src="/assets/images/kolase/kolase-pembangunan.png" alt="Program Pembangunan">
+                </div>
+
+                <div class="program-content">
+
+                    <span class="program-tag">
+                        Program YBIC
+                    </span>
+
+                    <h2>Program Pembangunan</h2>
+
+                    <p>
+                        Ketersediaan sarana dan prasarana yang memadai memiliki peran penting dalam mendukung berbagai
+                        aktivitas masyarakat. Oleh karena itu, Yayasan Bangun Insan Cita menghadirkan Program
+                        Pembangunan sebagai bentuk kontribusi dalam menyediakan fasilitas yang dapat dimanfaatkan untuk
+                        kegiatan pendidikan, keagamaan, maupun sosial kemasyarakatan.
+                        <br><br>
+                        Program ini mencakup pembangunan masjid, rumah belajar, dan penyediaan sumur sebagai sarana
+                        pendukung kebutuhan masyarakat. Melalui pembangunan yang berkelanjutan, kami berharap dapat
+                        menciptakan lingkungan yang lebih nyaman, produktif, dan mampu menunjang peningkatan kualitas
+                        hidup masyarakat secara luas.
+                    </p>
+
+                    <div class="program-list">
+
+                        <div class="program-item">
+                            Masjid
+                        </div>
+
+                        <div class="program-item">
+                            Rumah Belajar
+                        </div>
+
+                        <div class="program-item">
+                            Sumur
+                        </div>
+
+                    </div>
+
+                    <div class="program-action">
+                        <a href="index.html#donasi" class="btn-donasi">
+                            Donasi Sekarang
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row">
+
+                <!-- Kolom 1 -->
+                <div class="col-md-4 footer-content col-address">
+                    <p>
+                        <span><i class="bi bi-geo-alt-fill"></i></span>Klampisan RT 01 RW 10 Kel. Kaliancar, Kec.
+                        Selogiri, Kab. Wonogiri
+                    </p>
+                    <p><span><i class="bi bi-stopwatch"></i></span>Operasional 08.00 s.d 16.00</p>
+                </div>
+
+                <!-- Kolom 2 -->
+                <div class="col-md-4 footer-content col-email">
+                    <p><span><i class="bi bi-envelope-fill"></i></span>ybicofficial@123.org</p>
+                    <p><span><i class="bi bi-telephone-fill"></i></span>+62 822-2739-7053</p>
+                    <p><span><i class="bi bi-whatsapp"></i></span>+62 822-2739-7053</p>
+                </div>
+
+                <!-- Kolom 3 -->
+                <div class="col-md-4 footer-content">
+                    <ul class="footer-menu">
+                        <li><a href="index.html#hero">Beranda</a></li>
+                        <li><a href="tentangKamiPage.html">Tentang Kami</a></li>
+                        <li><a href="programPage.html">Program</a></li>
+                        <li><a href="index.html#donasi">Donasi</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <hr>
+
+            <!-- Disclaimer -->
+            <div class="footer-note">
+                <p>
+                    Membangun harapan, menebarkan manfaat, dan menghadirkan perubahan nyata bagi masyarakat melalui
+                    pendidikan, sosial, dan kemanusiaan.
+                </p>
+                </p>
+            </div>
+
+            <hr>
+
+            <!-- Copyright -->
+            <div class="text-center">
+                <p>Copyright © 2026 YBIC – All Right Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WA FLOAT -->
+
+    <div class="wa-float">
+        <a href="HTTPS://wa.me/6282227397053" target="_blank" class="wa-btn">
+            Hubungi Kami<span><i class="bi bi-whatsapp"></i> </span></a>
+    </div>
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/js/script.js"></script>
+
+</html>

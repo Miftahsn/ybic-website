@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami</title>
+    <link rel="icon" type="image/x-icon" href="./assets/images/logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/tentangKami.css">
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand" href="index.html">
+                <img src="./assets/images/logo.png" alt="logo ybic" width="40" height="40">
+            </a>
+
+            <!-- Hamburger -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link poppins-semibold" href="index.html#hero">Beranda</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link poppins-semibold" href="tentangKamiPage.html">Tentang Kami</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link poppins-semibold dropdown-toggle" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Program
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" onclick="showProgram('sosial')"
+                                    href="programPage.html#sosial">Bantuan Sosial </a></li>
+
+                            <li><a class="dropdown-item" onclick="showProgram('pendidikan')"
+                                    href="programPage.html#pendidikan">Program Pendidikan </a></li>
+
+                            <li><a class="dropdown-item" onclick="showProgram('pembangunan')"
+                                    href="programPage.html#pembangunan">Program Pembangunan </a></li>
+
+                        </ul>
+                    </li>
+
+
+
+                    <li class="nav-item">
+                        <a class="nav-link poppins-semibold" href="index.html#kontak">Kontak</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link poppins-semibold" href="index.html#donasi">
+
+                            Donasi
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- TENTANG -->
+    <section class="tentang-section">
+        <div class="container">
+
+            <h2 class="tentang-title">
+                Tentang <span>Bagun Insan Cita</span>
+            </h2>
+
+            <!-- TAB BUTTON -->
+            <button class="tab-btn active" onclick="showTab(event, 'visi')">
+                Visi Misi
+            </button>
+
+            <button class="tab-btn" onclick="showTab(event, 'logo')">
+                Makna Logo
+            </button>
+
+            <button class="tab-btn" onclick="showTab(event, 'pdf-legalitas')">
+                PDF Legalitas
+            </button>
+
+            <button class="tab-btn" onclick="showTab(event, 'struktur')">
+                Struktur Organisasi
+            </button>
+
+            <!-- VISI MISI -->
+            <div id="visi" class="row align-items-start content-wrapper tab-content active">
+
+                <div>
+                    <h2 class="poltawski-nowy">Visi
+                        <span class="text-primary">Bangun Insan Cita</span>
+                    </h2>
+
+                    <p>
+                        Terwujudnya masyarakat yang sejahtera, mandiri, berakhlak, dan berdaya melalui pendidikan,
+                        pemberdayaan ekonomi, pembangunan sosial, serta semangat kepedulian terhadap sesama.
+                    </p>
+
+                    <h2 class="poltawski-nowy">Misi
+                        <span class="text-primary">Bagun Insan Cita</span>
+                    </h2>
+
+                    <p>
+                        <strong>1. Mewujudkan Yayasan yang Mandiri dan Profesional</strong>
+                        Mengembangkan tata kelola yayasan yang profesional, transparan, dan akuntabel guna memberikan
+                        pelayanan terbaik serta memastikan setiap program berjalan secara efektif dan berkelanjutan.
+                    </p>
+
+                    <p><strong>2. Mengajak Masyarakat untuk Peduli terhadap Lingkungan dan Sesama</strong>Menumbuhkan
+                        kesadaran serta partisipasi aktif masyarakat dalam kegiatan sosial, kemanusiaan, pendidikan, dan
+                        pelestarian lingkungan demi terciptanya kehidupan yang lebih baik dan harmonis.
+
+                    </p>
+                    <p><strong>3. Terciptanya Hubungan Harmonis antara Yayasan</strong>Membangun kemitraan yang kuat
+                        dengan masyarakat, donatur, relawan, dan berbagai pihak terkait guna mewujudkan kolaborasi yang
+                        bermanfaat serta memberikan dampak positif yang berkelanjutan.
+                    </p>
+                </div>
+            </div>
+
+            <!-- MAKNA LOGO -->
+            <div id="logo" class="row align-items-start content-wrapper tab-content">
+                <h2 class="poltawski-nowy">Makna Simbolis Logo Yayasan</h2>
+
+                <div class="row align-items-start">
+
+                    <div class="col-lg-7 order-2 order-lg-1 makna-logo-content">
+                        <p>Logo yayasan ini dirancang sebagai rangkuman nilai, harapan, dan arah langkah yang kami
+                            pegang bersama. Setiap elemen di dalamnya bukan sekadar bentuk visual, melainkan simbol dari
+                            cara kami memandang manusia, alam, dan masa depan.
+                        </p>
+                        <p>
+                            <strong>Lingkaran </strong>melambangkan keutuhan dan perlindungan.Tanpa sudut yang tajam, ia
+                            hadir sebagai
+                            bentuk yang tidak melukai, mencerminkan niat untuk merangkul dan menjaga.
+                        </p>
+                        <p><strong>Warna Hijau</strong>merepresentasikan harapan akan bumi yang lestari.Dunia yang
+                            sejuk, hidup, dan layak diwariskan kepada generasi berikutnya.
+
+
+                        </p>
+                        <p><strong>Kitab Kuning</strong>menjadi simbol pijakan nilai dan pengetahuan.Di atasnya kami
+                            belajar melangkah, memahami arah, dan menumbuhkan kesadaran.
+                        </p>
+                        <p><strong>Dua anak</strong>yang berjalan bersama menggambarkan kebersamaan dan tanggung jawab.
+                            Bahwa masa depan tidak dibangun sendirian, melainkan ditopang bersama, dengan saling
+                            menguatkan.
+                        </p>
+                    </div>
+
+                    <div class="col-lg-5 order-1 order-lg-2 text-center">
+                        <img src="./assets/images/logo.png" class="logo-image" alt="">
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- HISTORY -->
+            <div id="pdf-legalitas" class="row align-items-start content-wrapper tab-content pdf-legalitas">
+                <h2 class="poltawski-nowy">PDF Legalitas</h2>
+                <div class="legalitas-wrapper">
+
+                    <div class="legalitas-item">
+                        <img src="assets/images/legalisir/DINSOS YBIC.jpg" alt="Dinas Sosial">
+                    </div>
+
+                    <div class="legalitas-item">
+                        <img src="./assets/images/legalisir/hukum dan hak asasi manusia.jpg" alt="SK Kemenkumham">
+                    </div>
+
+                    <div class="legalitas-item">
+                        <img src="./assets/images/legalisir/kelurahan.jpg" alt="Surat Kelurahan">
+                    </div>
+
+
+                </div>
+            </div>
+
+            <!-- STRUKTUR -->
+            <div id="struktur" class="row align-items-start content-wrapper tab-content struktur">
+                <h2 class="poltawski-nowy">Struktur Organisasi</h2>
+                <img src="./assets/images/rectangle_104.png" alt="struktur organisasi">
+
+            </div>
+        </div>
+
+
+    </section>
+    <!-- WA FLOAT -->
+
+    <!-- FOOTER -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row">
+
+                <!-- Kolom 1 -->
+                <div class="col-md-4 footer-content col-address">
+                    <p>
+                        <span><i class="bi bi-geo-alt-fill"></i></span>Klampisan RT 01 RW 10 Kel. Kaliancar, Kec.
+                        Selogiri, Kab. Wonogiri
+                    </p>
+                    <p><span><i class="bi bi-stopwatch"></i></span>Operasional 08.00 s.d 16.00</p>
+                </div>
+
+                <!-- Kolom 2 -->
+                <div class="col-md-4 footer-content col-email">
+                    <p><span><i class="bi bi-envelope-fill"></i></span>ybicofficial@123.org</p>
+                    <p><span><i class="bi bi-telephone-fill"></i></span>+62 822-2739-7053</p>
+                    <p><span><i class="bi bi-whatsapp"></i></span>+62 822-2739-7053</p>
+                </div>
+
+                <!-- Kolom 3 -->
+                <div class="col-md-4 footer-content">
+                    <ul class="footer-menu">
+                        <li><a href="index.html#hero">Beranda</a></li>
+                        <li><a href="tentangKamiPage.html">Tentang Kami</a></li>
+                        <li><a href="programPage.html">Program</a></li>
+                        <li><a href="index.html#donasi">Donasi</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <hr>
+
+            <!-- Disclaimer -->
+            <div class="footer-note">
+                <p>
+                    Membangun harapan, menebarkan manfaat, dan menghadirkan perubahan nyata bagi masyarakat melalui
+                    pendidikan, sosial, dan kemanusiaan.
+                </p>
+                </p>
+            </div>
+
+            <hr>
+
+            <!-- Copyright -->
+            <div class="text-center">
+                <p>Copyright © 2026 YBIC – All Right Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="wa-float">
+        <a href="HTTPS://wa.me/6282227397053" target="_blank" class="wa-btn">
+            Hubungi Kami<span><i class="bi bi-whatsapp"></i> </span></a>
+    </div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/js/script.js"></script>
+
+</html>
